@@ -1,0 +1,10 @@
+Relacje:
+Car – Engine kompozycja Car HAS-A Engine
+Dog – Animal dziedziczenie Dog IS-A Animal
+House – Address kompozycja House HAS-A Address
+Manager – Employee dziedziczenie Manager IS-A Employee
+Computer – Processor kompozycja Computer HAS-A Processor
+Student – University Agregacja University HAS-A Student ale student istnieje niezaleznie od uniwersytetu
+Book – Author kompozycja Book HAS-A Author
+Order – PaymentMethod Order USES-A PaymentMethod
+
