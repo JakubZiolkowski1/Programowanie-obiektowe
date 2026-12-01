@@ -1,0 +1,5 @@
+A()
+B()
+B.show
+
+Wybrana jest implementacja B.show bo stworzyliśmy obiekt B w którym nadpisujemy metodę show
